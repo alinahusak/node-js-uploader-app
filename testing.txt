@@ -1,0 +1,2 @@
+Hi from the uploader!
+This small file is used to try out the TCP upload.
